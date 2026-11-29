@@ -173,3 +173,25 @@
   font: 800 24px var(--display);
   letter-spacing: -1px;
 }
+
+
+/* Client testimonials */
+.testimonials-intro p{max-width:620px}
+.testimonial-grid{display:grid;grid-template-columns:minmax(0,620px);gap:22px;margin-top:32px}
+.testimonial-card{padding:30px;border:1px solid var(--line);border-radius:10px;background:var(--card);transition:border-color .2s,transform .2s}
+.testimonial-card:hover{border-color:#657553;transform:translateY(-3px)}
+.testimonial-card-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.testimonial-source,.testimonial-project>span{font:9px var(--mono);letter-spacing:1.2px;color:var(--primary)}
+.testimonial-rating{color:#f28a36;letter-spacing:2px;font-size:17px;white-space:nowrap}
+.testimonial-rating b{color:var(--text);font:700 12px 'Manrope',sans-serif;letter-spacing:0;margin-left:5px}
+.testimonial-card blockquote{margin:24px 0;color:var(--text);font-family:var(--display);font-size:clamp(19px,2.2vw,25px);line-height:1.5}
+.testimonial-client{display:flex;align-items:center;gap:12px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.testimonial-avatar{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#303b28;color:var(--primary);font:700 13px var(--mono)}
+.testimonial-client strong,.testimonial-client span{display:block}
+.testimonial-client strong{font-size:13px;color:var(--text)}
+.testimonial-client span{font-size:11px;color:var(--muted)}
+.testimonial-project{padding-top:19px}
+.testimonial-project strong{display:block;margin-top:6px;font-size:14px;color:var(--text)}
+.testimonial-project p,.testimonial-disclaimer{font-size:11px;line-height:1.7;margin:7px 0 0}
+.testimonial-disclaimer{padding-top:14px;border-top:1px solid var(--line);font-size:10px}
+@media(max-width:560px){.testimonial-card{padding:22px}.testimonial-card-top{align-items:flex-start;flex-direction:column}.testimonial-card blockquote{font-size:20px}}
