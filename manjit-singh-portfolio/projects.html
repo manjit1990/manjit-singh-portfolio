@@ -178,7 +178,30 @@
             </article>
 
             <article class="project-tile project-tile--concept">
-              <div class="project-tile-visual"><span class="project-tile-number">05</span><span class="project-visual-icon">⌘</span><span class="project-visual-caption">Architecture · Performance</span></div>
+              <div class="project-tile-visual project-tile-visual--whatsapp"><span class="project-tile-number">05</span><span class="project-visual-icon">WA</span><span class="project-visual-caption">WhatsApp Commerce · Automation</span></div>
+              <div class="project-tile-body">
+                <p class="project-tile-kicker">Business Automation · Prototype</p>
+                <h3>ShopOrderDemo — WhatsApp Ordering</h3>
+                <p class="project-tile-summary">A conversational ordering prototype that guides customers through product categories, product selection, quantities, cart review, and order confirmation using WhatsApp.</p>
+                <div class="project-tech"><span>WhatsApp Cloud API</span><span>Cloudflare Workers</span><span>Webhooks</span><span>JavaScript</span><span>Cloudflare D1</span></div>
+                <div class="project-tile-actions"><a class="btn secondary" href="https://developers.facebook.com/docs/whatsapp/cloud-api/" target="_blank" rel="noopener noreferrer">WhatsApp Cloud API ↗</a><a class="btn secondary" href="https://workers.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Workers ↗</a></div>
+                <details class="project-case-study">
+                  <summary>View case study</summary>
+                  <div class="project-case-content">
+                    <div class="detail-item"><span class="detail-label">Project Overview</span><p>ShopOrderDemo explores how a small shop can accept orders inside a familiar WhatsApp conversation instead of asking customers to install a separate shopping app. The prototype connects a WhatsApp webhook to a Cloudflare Worker that handles incoming events and sends replies through the WhatsApp Cloud API.</p></div>
+                    <div class="detail-item"><span class="detail-label">Customer Journey</span><p>Welcome message → browse categories → view products → choose quantity → review cart → update item quantities or remove products → proceed toward payment → receive order confirmation. Payment, invoice, and delivery steps should be described as planned or demo-only until verified end to end.</p></div>
+                    <div class="detail-item"><span class="detail-label">My Role</span><p>Designed and implemented the demo integration flow, webhook handling, message processing, and Cloudflare Worker deployment.</p></div>
+                    <div class="detail-item"><span class="detail-label">Engineering Approach</span><p>Cloudflare Workers provides the serverless webhook endpoint. The Worker receives Meta webhook events, interprets incoming messages, maintains the conversation flow, and calls the WhatsApp Cloud API to send replies. Cloudflare D1 is used in the demo architecture for lightweight structured storage where configured.</p></div>
+                    <div class="detail-item"><span class="detail-label">Key Engineering Considerations</span><p>Webhook verification, idempotent event handling, secure token storage, API error handling, message delivery status, and clear separation between demo/test numbers and production business numbers.</p></div>
+                    <div class="detail-item"><span class="detail-label">Current Status</span><p>Prototype / integration demo. Production messaging depends on Meta business setup, phone-number display-name approval, account billing, and successful end-to-end testing. This case study does not claim that production messaging or payment processing is live.</p></div>
+                    <div class="detail-item"><span class="detail-label">Potential Business Use</span><p>Product enquiries, catalogue browsing, order capture, cart updates, and customer notifications for retail shops, grocery stores, and restaurants.</p></div>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <article class="project-tile project-tile--concept">
+              <div class="project-tile-visual"><span class="project-tile-number">06</span><span class="project-visual-icon">⌘</span><span class="project-visual-caption">Architecture · Performance</span></div>
               <div class="project-tile-body">
                 <p class="project-tile-kicker">Engineering</p>
                 <h3>Production Android Applications</h3>
@@ -193,7 +216,7 @@
             </article>
 
             <article class="project-tile project-tile--concept">
-              <div class="project-tile-visual project-tile-visual--api"><span class="project-tile-number">06</span><span class="project-visual-icon">{ }</span><span class="project-visual-caption">Networking · Data</span></div>
+              <div class="project-tile-visual project-tile-visual--api"><span class="project-tile-number">07</span><span class="project-visual-icon">{ }</span><span class="project-visual-caption">Networking · Data</span></div>
               <div class="project-tile-body">
                 <p class="project-tile-kicker">Integrations</p>
                 <h3>API &amp; Backend Integration</h3>
@@ -208,7 +231,7 @@
             </article>
 
             <article class="project-tile project-tile--concept">
-              <div class="project-tile-visual project-tile-visual--release"><span class="project-tile-number">07</span><span class="project-visual-icon">↗</span><span class="project-visual-caption">Automation · Delivery</span></div>
+              <div class="project-tile-visual project-tile-visual--release"><span class="project-tile-number">08</span><span class="project-visual-icon">↗</span><span class="project-visual-caption">Automation · Delivery</span></div>
               <div class="project-tile-body">
                 <p class="project-tile-kicker">Release Engineering</p>
                 <h3>App Release &amp; CI/CD</h3>
