@@ -93,6 +93,8 @@
 .project-tile--concept .project-tile-visual{position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;aspect-ratio:16/9;background:radial-gradient(ellipse at 50% 35%,#39452d 0%,#252d21 55%,#1b201a 100%);color:var(--primary);overflow:hidden}
 .project-tile-visual--api{background:radial-gradient(ellipse at 50% 35%,#293b49 0%,#222a2c 58%,#1b201a 100%)}
 .project-tile-visual--release{background:radial-gradient(ellipse at 50% 35%,#4a3b2a 0%,#2b2920 58%,#1b201a 100%)}
+.project-tile-visual--fire{background:radial-gradient(ellipse at 50% 35%,#663b2c 0%,#352821 58%,#1b201a 100%)}
+.project-tile-visual--fire .project-visual-icon{display:grid;place-items:center;width:76px;height:76px;border:2px solid #f2a16b;border-radius:24px;color:#f2a16b;font:800 24px var(--display);letter-spacing:-1px}
 .project-visual-icon{font:700 48px var(--display);letter-spacing:-3px}
 .project-visual-caption{font:9px var(--mono);letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
 .project-note a{color:var(--primary);text-decoration:none}
