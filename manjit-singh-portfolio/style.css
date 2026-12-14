@@ -197,3 +197,5 @@
 .testimonial-project p,.testimonial-disclaimer{font-size:11px;line-height:1.7;margin:7px 0 0}
 .testimonial-disclaimer{padding-top:14px;border-top:1px solid var(--line);font-size:10px}
 @media(max-width:560px){.testimonial-card{padding:22px}.testimonial-card-top{align-items:flex-start;flex-direction:column}.testimonial-card blockquote{font-size:20px}}
+.services-aside{margin-top:-6px;font-size:13px}.services-aside a{color:var(--primary)}.footer-content a{color:var(--primary)}
+.automation-copy h1{font-size:clamp(30px,3.5vw,48px);letter-spacing:-1.6px;margin:0 0 24px}
