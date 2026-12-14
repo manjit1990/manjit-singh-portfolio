@@ -1,0 +1,6 @@
+# Files Wrangler must not serve as public static assets
+.assetsignore
+wrangler.jsonc
+cloudflare-demo-worker.js
+cloudflare-demo-schema.sql
+netlify.toml
