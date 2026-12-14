@@ -199,3 +199,5 @@
 @media(max-width:560px){.testimonial-card{padding:22px}.testimonial-card-top{align-items:flex-start;flex-direction:column}.testimonial-card blockquote{font-size:20px}}
 .services-aside{margin-top:-6px;font-size:13px}.services-aside a{color:var(--primary)}.footer-content a{color:var(--primary)}
 .automation-copy h1{font-size:clamp(30px,3.5vw,48px);letter-spacing:-1.6px;margin:0 0 24px}
+.contact-cta{align-items:center}.contact-link{font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:4px}.contact-link:hover{color:var(--primary)}.contact-trust{margin:22px 0 0;font:11px/1.8 var(--mono);letter-spacing:.6px;color:var(--primary)}
+.contact-boxes p{font-size:13px;margin:0;color:var(--text)}
