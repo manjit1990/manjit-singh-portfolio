@@ -12,16 +12,51 @@ function showCover() {
   chapters.hidden = false;
 }
 
-function playChapter(start, fromCover = false) {
+// A static host can serve the MP4 but ignore byte ranges. For jumps outside
+// the seekable range, load one local copy on demand and reuse it for replay.
+let chapterSource;
+let selection = 0;
+const loading = document.createElement('p');
+loading.setAttribute('role', 'status');
+loading.hidden = true;
+loading.textContent = 'Loading the selected chapter…';
+walkthrough.append(loading);
+
+async function loadChapterSource() {
+  const response = await fetch(video.src);
+  if (!response.ok) throw new Error('Demo unavailable');
+  return URL.createObjectURL(await response.blob());
+}
+
+async function playChapter(start, fromCover = false) {
+  const request = ++selection;
   videoError.hidden = true;
-  playButton.hidden = true;
-  video.controls = true;
-  if (fromCover) video.focus({ preventScroll: true });
-  video.currentTime = start;
-  video.play().catch(error => {
-    // Seeking or pausing before playback starts can cancel an earlier play request.
+  loading.hidden = true;
+  try {
+    const ranges = video.seekable;
+    if (start > 0 && !video.src.startsWith('blob:') &&
+        (!ranges.length || ranges.end(ranges.length - 1) < start)) {
+      if (!video.paused) video.pause();
+      loading.hidden = false;
+      chapterSource ??= loadChapterSource().catch(error => {
+        chapterSource = null;
+        throw error;
+      });
+      const url = await chapterSource;
+      if (request !== selection) return;
+      loading.hidden = true;
+      video.src = url;
+    }
+    playButton.hidden = true;
+    video.controls = true;
+    if (fromCover) video.focus({ preventScroll: true });
+    video.currentTime = start;
+    await video.play();
+  } catch (error) {
+    if (request !== selection) return;
+    loading.hidden = true;
     if (error.name !== 'AbortError') videoError.hidden = false;
-  });
+  }
 }
 
 function markChapter() {
@@ -105,6 +140,8 @@ if (reader.showModal) {
       if (reader.open) reader.close();
       return;
     }
+    selection++;
+    loading.hidden = true;
     if (!video.paused) video.pause();
     for (const item of studies) item.hidden = item !== study;
     reader.setAttribute('aria-labelledby', study.getAttribute('aria-labelledby'));
