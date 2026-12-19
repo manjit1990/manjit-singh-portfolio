@@ -3,26 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Selected Android and mobile engineering projects by Manjit Singh, including app case studies, challenges, solutions, and technologies." />
+    <meta name="description" content="Watch a one-minute fire safety inspection demo and explore Manjit Singh’s Android, iOS and web projects in transport, healthcare and commerce." />
     <meta property="og:title" content="Projects | Manjit Singh — Senior Mobile Engineer" />
-    <meta property="og:description" content="Explore selected mobile app projects and engineering case studies." />
+    <meta property="og:description" content="See how fire safety teams dispatch a technician, complete an inspection and review the report. Explore more mobile and web projects by Manjit Singh." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://manjit-singh-portfolio.mbmanjit5.workers.dev/projects" />
     <link rel="canonical" href="https://manjit-singh-portfolio.mbmanjit5.workers.dev/projects" />
-    <meta property="og:image" content="https://manjit-singh-portfolio.mbmanjit5.workers.dev/assets/og-image.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Manjit Singh, Senior Mobile Engineer" />
+    <meta property="og:image" content="https://manjit-singh-portfolio.mbmanjit5.workers.dev/assets/Fire-Safety-Client-Cover.webp" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:image:alt" content="Fire safety inspections on the web dashboard and technician app" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://manjit-singh-portfolio.mbmanjit5.workers.dev/assets/og-image.jpg" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="twitter:image" content="https://manjit-singh-portfolio.mbmanjit5.workers.dev/assets/Fire-Safety-Client-Cover.webp" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <title>Projects | Manjit Singh — Senior Mobile Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="projects.css" />
   </head>
-  <body>
+  <body class="projects-page">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="page-shell">
       <header class="topbar container">
@@ -39,285 +40,333 @@
           <a href="projects.html" class="is-active" aria-current="page">Projects</a>
           <a href="index.html#process">Process</a>
           <a href="index.html#contact">Contact</a>
-          <a class="btn-pill" href="index.html#contact">Let's Talk</a>
+          <a class="btn-pill" href="index.html#contact">Let's Talk <span aria-hidden="true">↗</span></a>
         </nav>
       </header>
-      <main>
-        <section class="hero-section container projects-page-hero">
-          <div class="hero-copy">
-            <span class="status-pill">Selected Work</span>
-            <h1>Real apps.<br /><span>Real solutions.</span></h1>
-            <p class="tagline">ANDROID / KOTLIN / MOBILE ENGINEERING</p>
-            <p class="intro">A closer look at selected projects, the problems they address, and the engineering approach behind them.</p>
-            <div class="hero-actions">
-              <a class="btn primary" href="index.html#contact">Discuss Your Project <span aria-hidden="true">↗</span></a>
-              <a class="btn secondary" href="index.html">Back to Home</a>
+      <main id="main-content" class="container">
+        <article class="spotlight" id="fire-safety" aria-labelledby="featured-title">
+          <div class="spotlight-copy">
+            <p class="work-label">
+              <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.5">
+                <path d="M12 0v24M0 12h24M3.5 3.5l17 17m0-17-17 17"/>
+              </svg>
+              Featured project
+            </p>
+            <h1 id="featured-title">Fire Safety <br />Management<span>.</span></h1>
+            <p class="spotlight-intro">Dispatchers schedule inspections on the web. Technicians complete checklists, attach photos and send reports from their phones.</p>
+            <ul class="platforms" aria-label="Platforms">
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                  <path fill-rule="evenodd" d="M6.6 7.7 4.5 4.1a.55.55 0 0 1 .95-.55L7.6 7.2a12 12 0 0 1 8.8 0l2.15-3.65a.55.55 0 0 1 .95.55l-2.1 3.6A11.6 11.6 0 0 1 24 18H0A11.6 11.6 0 0 1 6.6 7.7ZM6.4 14a1.15 1.15 0 1 0 0-2.3 1.15 1.15 0 0 0 0 2.3Zm11.2 0a1.15 1.15 0 1 0 0-2.3 1.15 1.15 0 0 0 0 2.3Z"/>
+                </svg>
+                Android
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16.8 1c.1 2.9-2.2 5.2-4.7 5.1C11.9 3.7 14.2 1.2 16.8 1Zm4.1 7.6c-3.9 2.4-3.5 7.1.6 8.7-1 2.6-3.1 5.7-5.1 5.7-1.4 0-2.2-.9-4-.9s-2.8.9-4.1.9C5.8 23 2 17.1 2 12.5c0-4.2 2.7-6.5 5.8-6.5 1.6 0 3.1 1.1 4.3 1.1 1.1 0 2.9-1.1 4.5-1.1 1.7 0 3.3.8 4.3 2.6Z"/>
+                </svg>
+                iOS
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none">
+                  <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/>
+                </svg>
+                Web
+              </li>
+            </ul>
+          </div>
+          <div class="walkthrough">
+            <div class="demo-frame">
+              <video controls playsinline preload="none" width="1920" height="1080"
+                     poster="assets/Fire-Safety-Client-Cover.webp" src="assets/Fire-Safety-Client.mp4"
+                     aria-label="Fire Safety inspections, from dispatch to the final report">
+                <a href="assets/Fire-Safety-Client.mp4">Watch the one-minute Fire Safety demo</a>
+              </video>
+              <button class="play-demo" type="button" hidden>
+                <span class="play-label">
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 2.1a1 1 0 0 1 1.5-.9l10 5.9a1 1 0 0 1 0 1.8l-10 5.9a1 1 0 0 1-1.5-.9Z"/></svg>
+                  Watch demo <span>1:00</span>
+                </span>
+              </button>
+            </div>
+            <div class="chapters" role="group" aria-label="Play a demo chapter" hidden>
+              <button type="button" data-start="0"><span>0:00</span> Dispatch</button>
+              <button type="button" data-start="22"><span>0:22</span> Inspection</button>
+              <button type="button" data-start="48"><span>0:48</span> Report</button>
+            </div>
+            <p class="video-error" role="status" hidden>Having trouble playing the demo? <a href="assets/Fire-Safety-Client.mp4">Open the video directly</a>.</p>
+          </div>
+          <div class="spotlight-actions">
+            <a class="btn primary" href="#fire-safety-case">View case study <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <a class="text-action" href="index.html#contact">Discuss a project</a>
+          </div>
+        </article>
+
+        <section class="collection" aria-labelledby="collection-title">
+          <div class="collection-header" id="projects">
+            <h2 id="collection-title">More projects</h2>
+            <div class="work-filters" role="group" aria-label="Filter projects by industry" hidden>
+              <button type="button" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="transport" aria-pressed="false">Ride-hailing</button>
+              <button type="button" data-filter="health" aria-pressed="false">Healthcare</button>
+              <button type="button" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
+              <button type="button" data-filter="commerce" aria-pressed="false">Commerce</button>
+            </div>
+            <span class="work-count" role="status"></span>
+          </div>
+          <div class="work-grid">
+            <a class="work-card" data-category="transport" href="#driver" aria-label="View Los Móviles · Driver case study">
+              <div class="work-cover cover-driver">
+                <img src="assets/los-moviles-welcome.webp" loading="lazy" alt="" />
+                <img src="assets/los-moviles-active-trip.webp" loading="lazy" alt="" />
+                <img src="assets/los-moviles-home-map.webp" loading="lazy" alt="" />
+              </div>
+              <div class="work-info">
+                <p class="work-label">Ride-hailing</p>
+                <h3>Los Móviles · Driver</h3>
+                <p>Manage availability, pickups and passenger chat from one map.</p>
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </div>
+            </a>
+            <a class="work-card" data-category="health" href="#my-imc" aria-label="View My IMC case study">
+              <div class="work-cover cover-my-imc">
+                <img src="assets/imc_registration_portfolio.webp" loading="lazy" alt="" />
+                <img src="assets/laboratory_reports_portfolio.webp" loading="lazy" alt="" />
+                <img src="assets/medical_app_portfolio_showcase.webp" loading="lazy" alt="" />
+              </div>
+              <div class="work-info">
+                <p class="work-label">Healthcare</p>
+                <h3>My IMC</h3>
+                <p>Register as a patient, check lab reports and review medication details.</p>
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </div>
+            </a>
+            <a class="work-card" data-category="lifestyle" href="#quotes" aria-label="View Daily Motivational Quotes case study">
+              <div class="work-cover cover-quotes">
+                <img src="assets/find_quotes_for_every_mood.webp" loading="lazy" alt="" />
+                <img src="assets/save_your_favorite_quotes.webp" loading="lazy" alt="" />
+                <img src="assets/start-every-day-inspired.webp" loading="lazy" alt="" />
+              </div>
+              <div class="work-info">
+                <p class="work-label">Lifestyle</p>
+                <h3>Daily Motivational Quotes</h3>
+                <p>Find quotes by mood, build collections and set daily reminders.</p>
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </div>
+            </a>
+            <a class="work-card" data-category="transport" href="#passenger" aria-label="View Los Móviles · Passenger case study">
+              <div class="work-cover cover-passenger">
+                <img src="assets/taxi_app_portfolio_promo.webp" loading="lazy" alt="" />
+                <img src="assets/taxi_driver_tracking_portfolio.webp" loading="lazy" alt="" />
+                <img src="assets/taxi_app_portfolio_showcase.webp" loading="lazy" alt="" />
+              </div>
+              <div class="work-info">
+                <p class="work-label">Ride-hailing</p>
+                <h3>Los Móviles · Passenger</h3>
+                <p>Book a taxi, compare fare options and follow the driver’s arrival.</p>
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </div>
+            </a>
+            <a class="work-card" data-category="commerce" href="#shoporder" aria-label="View ShopOrder case study">
+              <div class="work-cover cover-shoporder">
+                <img src="assets/shoporder-banner.webp" loading="lazy" alt="" />
+              </div>
+              <div class="work-info">
+                <p class="work-label">Commerce</p>
+                <h3>ShopOrder</h3>
+                <p>Browse products, edit a cart and place an order in WhatsApp.</p>
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section class="engineering" aria-labelledby="engineering-title">
+          <h2 id="engineering-title">Engineering services</h2>
+          <div>
+            <details>
+              <summary>Android development</summary>
+              <p>I build Kotlin apps with Jetpack Compose and structure the code around MVVM or MVI. I use coroutines for background work and support offline use, Firebase integration and performance tuning.</p>
+            </details>
+            <details>
+              <summary>API and backend integration</summary>
+              <p>I connect apps to REST APIs with Retrofit and OkHttp, handle errors and cache data. Offline queues keep changes ready to sync when a connection returns. WebSockets and notifications support live updates.</p>
+            </details>
+            <details>
+              <summary>App releases and CI/CD</summary>
+              <p>I set up GitHub Actions to run tests, build and sign Android releases, then help teams roll out updates in stages and monitor them on Google Play.</p>
+            </details>
+          </div>
+        </section>
+
+        <section class="work-contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Have a project in mind?</h2>
+          <div class="contact-cta">
+            <a class="btn primary" href="index.html#demo-request">Request a free demo <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            <a class="contact-link" href="mailto:mbmanjit5@gmail.com?subject=Project%20Enquiry">mbmanjit5@gmail.com</a>
+          </div>
+          <p>Based in India (IST) · Available across US, European and Australian time zones · Replies within 24 hours</p>
+        </section>
+
+        <!-- Direct links still reach these case studies without JavaScript. -->
+
+        <article class="study" id="fire-safety-case" aria-labelledby="fire-safety-case-title">
+          <div class="study-media">
+            <div class="study-images">
+              <a href="assets/Fire-Safety-Client-Cover.webp" target="_blank" rel="noopener"><img src="assets/Fire-Safety-Client-Cover.webp" alt="Inspection schedule on the admin dashboard and visit details on a phone" loading="lazy" /></a>
+              <a href="assets/FireService-Safety-Management-Suite.webp" target="_blank" rel="noopener"><img src="assets/FireService-Safety-Management-Suite.webp" alt="FireService dashboard, work orders and technician screens" loading="lazy" /></a>
             </div>
           </div>
-          <div class="projects-page-aside">
-            <span class="automation-eyebrow">What you'll find</span>
-            <h3>Product thinking meets practical engineering.</h3>
-            <p>Project context, my role, challenges, solutions, key features, and technology choices—presented in a client-friendly format.</p>
-          </div>
-        </section>
-        <div class="expertise-strip" aria-label="Core expertise"><div class="container"><span>ANDROID DEVELOPMENT</span><i aria-hidden="true">✳</i><span>KOTLIN & COMPOSE</span><i aria-hidden="true">✳</i><span>API INTEGRATIONS</span><i aria-hidden="true">✳</i><span>PRODUCTION DELIVERY</span></div></div>
-        <!-- FEATURED PROJECTS SECTION -->
-        <section id="main-content" class="content-section container">
-          <div class="section-label">Featured Work</div>
-          <div class="projects-intro">
-            <h2>Mobile products I've built</h2>
-            <p>Explore selected Android projects, product outcomes, and engineering work. Open any case study for the challenge, solution, and key features.</p>
-          </div>
-          <div class="hero-actions" style="margin-top:20px"><a class="btn secondary" href="index.html">← Back to Home</a><a class="btn primary" href="index.html#contact">Discuss a Project ↗</a></div>
-
-          <div class="project-grid">
-            <article class="project-tile">
-              <a class="project-tile-media" href="assets/los-moviles-home-map.webp" target="_blank" rel="noopener noreferrer" aria-label="View Los Móviles driver app screenshot">
-                <img src="assets/los-moviles-home-map.webp" alt="Los Móviles driver app availability map and service area" loading="lazy" />
-                <span class="project-tile-number">01</span>
-              </a>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Ride-hailing · Production app</p>
-                <h3>Los Móviles: Conductor</h3>
-                <p class="project-tile-summary">A driver app on Google Play with 10K+ downloads, helping taxi drivers manage availability, trips, and passenger communication.</p>
-                <div class="project-tech"><span>Android</span><span>Live maps</span><span>In-app chat</span></div>
-                <div class="project-tile-actions"><a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.losmoviles.conductor" target="_blank" rel="noopener noreferrer">Google Play ↗</a></div>
-                <details class="project-case-study">
-                  <summary>View case study</summary>
-                  <div class="project-case-content">
-                    <div class="detail-item"><span class="detail-label">My Role</span><p>Android Developer on the driver app.</p></div>
-                    <div class="detail-item"><span class="detail-label">Challenge</span><p>Drivers need to go online, accept a trip, reach passengers on time, and stay in contact while driving.</p></div>
-                    <div class="detail-item"><span class="detail-label">Solution</span><p>A map-first home screen shows availability and service radius. The active-trip screen brings pickup countdown, passenger details, payment information, address, call, and chat actions together.</p></div>
-                    <div class="detail-item"><span class="detail-label">Technology</span><p>Android application, location and map-based experience, trip workflow, and in-app communication. Add exact libraries and architecture only where you can verify your personal contribution.</p></div>
-                    <div class="detail-item"><span class="detail-label">Result</span><p>Published on Google Play with 10K+ downloads. The app brings driver availability, trip handling, and passenger communication into one driver-facing experience.</p></div>
-                    <div class="project-shots">
-                      <figure><img src="assets/los-moviles-welcome.webp" alt="Los Móviles driver app welcome screen" loading="lazy" /><figcaption>Welcome</figcaption></figure>
-                      <figure><img src="assets/los-moviles-home-map.webp" alt="Los Móviles driver app availability map" loading="lazy" /><figcaption>Availability map</figcaption></figure>
-                      <figure><img src="assets/los-moviles-active-trip.webp" alt="Los Móviles active trip screen" loading="lazy" /><figcaption>Active trip</figcaption></figure>
-                    </div>
-                  </div>
-                </details>
-              </div>
-            </article>
-
-            <article class="project-tile">
-              <a class="project-tile-media project-tile-media--portrait" href="assets/start-every-day-inspired.webp" target="_blank" rel="noopener noreferrer" aria-label="View motivational quotes app promotional screenshot">
-                <img src="assets/start-every-day-inspired.webp" alt="Daily motivational quotes app promotional screen" loading="lazy" />
-                <span class="project-tile-number">02</span>
-              </a>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Lifestyle · Google Play</p>
-                <h3>Daily Motivational Quotes &amp; Affirmations</h3>
-                <p class="project-tile-summary">A motivational app for discovering quotes by mood, browsing categories, saving favorites, creating collections, and receiving daily reminders.</p>
-                <div class="project-tech"><span>Kotlin</span><span>Android</span><span>Daily reminders</span></div>
-                <div class="project-tile-actions"><a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.motivation.affirmations&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Play ↗</a></div>
-                <details class="project-case-study">
-                  <summary>View case study</summary>
-                  <div class="project-case-content">
-                    <div class="detail-item"><span class="detail-label">My Role</span><p>Android development focused on quote discovery, favorites and collections, and a clear, engaging user interface.</p></div>
-                    <div class="detail-item"><span class="detail-label">Challenge</span><p>Help users find quotes that fit their mood quickly and return to saved inspiration without searching again.</p></div>
-                    <div class="detail-item"><span class="detail-label">Solution</span><p>Organize the experience around searchable categories and mood-based discovery, with favorites, collections, and daily reminders.</p></div>
-                    <div class="detail-item"><span class="detail-label">Key Features</span><p>Quote categories, search, favorites, collections, quote sharing, and daily motivational reminders.</p></div>
-                    <div class="detail-item"><span class="detail-label">Technology</span><p>Kotlin and Android, with app features for content discovery, saved collections, and scheduled reminders. Add specific storage, notification, and architecture libraries only if they match the shipped implementation.</p></div>
-                    <div class="detail-item"><span class="detail-label">Result</span><p>A focused lifestyle app experience that helps users discover, save, organize, and revisit motivational content. Public performance metrics are not available.</p></div>
-                    <div class="quote-screenshots" aria-label="Motivational quotes promotional screenshots">
-                      <a href="assets/start-every-day-inspired.webp" target="_blank" rel="noopener noreferrer"><img src="assets/start-every-day-inspired.webp" alt="Start Every Day Inspired" loading="lazy" /></a>
-                      <a href="assets/find_quotes_for_every_mood.webp" target="_blank" rel="noopener noreferrer"><img src="assets/find_quotes_for_every_mood.webp" alt="Find Quotes for Every Mood" loading="lazy" /></a>
-                      <a href="assets/save_your_favorite_quotes.webp" target="_blank" rel="noopener noreferrer"><img src="assets/save_your_favorite_quotes.webp" alt="Save Your Favorite Quotes" loading="lazy" /></a>
-                    </div>
-                  </div>
-                </details>
-              </div>
-            </article>
-
-            <article class="project-tile">
-              <a class="project-tile-media project-tile-media--portrait" href="assets/taxi_app_portfolio_showcase.webp" target="_blank" rel="noopener noreferrer" aria-label="View Los Móviles passenger taxi app screenshots">
-                <img src="assets/taxi_app_portfolio_showcase.webp" alt="Los Móviles passenger taxi app home screen with nearby taxi options" loading="lazy" />
-                <span class="project-tile-number">03</span>
-              </a>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Ride-hailing · Passenger app</p>
-                <h3>Los Móviles: Usuario</h3>
-                <p class="project-tile-summary">A passenger-facing taxi app for finding nearby taxis, booking rides, reviewing trip history, and tracking a driver in real time.</p>
-                <div class="project-tech"><span>Android</span><span>Maps &amp; Location</span><span>Ride-hailing</span></div>
-                <div class="project-tile-actions"><a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.losmoviles.usuario&amp;hl=en-US" target="_blank" rel="noopener noreferrer">Google Play ↗</a></div>
-                <details class="project-case-study">
-                  <summary>View case study</summary>
-                  <div class="project-case-content">
-                    <div class="detail-item"><span class="detail-label">My Role</span><p>Android development for the passenger experience. Add the exact modules you personally worked on to make your contribution clear.</p></div>
-                    <div class="detail-item"><span class="detail-label">Challenge</span><p>Passengers need to find a ride, understand fare options, follow driver arrival, and access previous trip details with minimal friction.</p></div>
-                    <div class="detail-item"><span class="detail-label">Solution</span><p>A map-led booking flow, ride and fare options, driver tracking, and trip history bring key passenger actions into one app experience.</p></div>
-                    <div class="detail-item"><span class="detail-label">Key Features</span><p>Nearby taxi discovery, ride booking, live driver tracking, trip history, fare options, and passenger support actions.</p></div>
-                    <div class="detail-item"><span class="detail-label">Technology</span><p>Android, map and location-based ride discovery, booking flow, and trip-status experience. Confirm the exact SDKs and modules you personally implemented before adding them here.</p></div>
-                    <div class="detail-item"><span class="detail-label">Result</span><p>A passenger-side ride-hailing experience that connects taxi discovery, booking, and trip visibility. Public usage or conversion metrics are not available.</p></div>
-                    <div class="project-shots">
-                      <figure><img src="assets/taxi_app_portfolio_showcase.webp" alt="Los Móviles passenger app home screen" loading="lazy" /><figcaption>Home &amp; nearby taxis</figcaption></figure>
-                      <figure><img src="assets/taxi_app_portfolio_promo.webp" alt="Taxi booking screen with map, fare and payment options" loading="lazy" /><figcaption>Ride booking</figcaption></figure>
-                      <figure><img src="assets/taxi_trip_history_portfolio.webp" alt="Passenger trip history and ride details" loading="lazy" /><figcaption>Trip history</figcaption></figure>
-                      <figure><img src="assets/taxi_driver_tracking_portfolio.webp" alt="Live driver tracking and ride status" loading="lazy" /><figcaption>Driver tracking</figcaption></figure>
-                    </div>
-                  </div>
-                </details>
-              </div>
-            </article>
-
-            <article class="project-tile">
-              <a class="project-tile-media project-tile-media--portrait" href="assets/medical_app_portfolio_showcase.webp" target="_blank" rel="noopener noreferrer" aria-label="View My IMC healthcare app screenshot">
-                <img src="assets/medical_app_portfolio_showcase.webp" alt="My IMC healthcare app mobile interface" loading="lazy" />
-                <span class="project-tile-number">04</span>
-              </a>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Healthcare · Google Play</p>
-                <h3>My IMC — Healthcare App</h3>
-                <p class="project-tile-summary">A healthcare mobile app from International Medical Center, bringing patient services and health information into a convenient mobile experience.</p>
-                <div class="project-tech"><span>Android</span><span>Healthcare</span><span>Patient services</span></div>
-                <div class="project-tile-actions"><a class="btn secondary" href="https://play.google.com/store/apps/details?id=sa.med.imc.myimc&amp;hl=en&amp;gl=US" target="_blank" rel="noopener noreferrer">Google Play ↗</a></div>
-                <details class="project-case-study">
-                  <summary>View case study</summary>
-                  <div class="project-case-content">
-                    <div class="detail-item"><span class="detail-label">My Role</span><p>Mobile app development for a healthcare experience. Specify the exact features and modules you personally delivered before using this as a detailed client case study.</p></div>
-                    <div class="detail-item"><span class="detail-label">Challenge</span><p>Patients need convenient access to healthcare services and relevant information from a mobile device.</p></div>
-                    <div class="detail-item"><span class="detail-label">Solution</span><p>A mobile-first interface brings key patient workflows together, with dedicated screens for registration, medical services, and health-related information.</p></div>
-                    <div class="detail-item"><span class="detail-label">Key Features</span><p>Healthcare service access, patient registration flows, laboratory report screens, and medication-related information, as represented in the portfolio visuals.</p></div>
-                    <div class="detail-item"><span class="detail-label">Technology</span><p>Android healthcare application and patient-facing mobile workflows. Confirm the exact libraries, APIs, and modules you personally delivered before publishing technical specifics.</p></div>
-                    <div class="detail-item"><span class="detail-label">Result</span><p>A mobile access point for patient services and health information. Public engagement or operational metrics are not available.</p></div>
-                    <div class="project-shots">
-                      <figure><img src="assets/medical_app_portfolio_showcase.webp" alt="My IMC healthcare app overview" loading="lazy" /><figcaption>App overview</figcaption></figure>
-                      <figure><img src="assets/imc_registration_portfolio.webp" alt="My IMC patient registration interface" loading="lazy" /><figcaption>Registration</figcaption></figure>
-                      <figure><img src="assets/laboratory_reports_portfolio.webp" alt="Healthcare app laboratory reports interface" loading="lazy" /><figcaption>Laboratory reports</figcaption></figure>
-                      <figure><img src="assets/medcare_medication_portfolio.webp" alt="Healthcare app medication information interface" loading="lazy" /><figcaption>Medication</figcaption></figure>
-                      <figure><img src="assets/complete_healthcare_app_portfolio.webp" alt="Complete healthcare app interface overview" loading="lazy" /><figcaption>Healthcare services</figcaption></figure>
-                    </div>
-                  </div>
-                </details>
-              </div>
-            </article>
-
-            <article class="project-tile project-tile--concept">
-              <a class="project-tile-media" href="assets/shoporder-banner.webp" target="_blank" rel="noopener noreferrer" aria-label="View ShopOrder WhatsApp ordering system showcase"><img src="assets/shoporder-banner.webp" alt="ShopOrder WhatsApp ordering system showcase with product browsing, cart management, and order flow" loading="lazy" /><span class="project-tile-number">05</span></a>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Business Automation · Commerce</p>
-                <h3>ShopOrder — WhatsApp Ordering System</h3>
-                <p class="project-tile-summary">A WhatsApp-based ordering solution for small businesses. Customers can discover product categories, select items and quantities, review and update their cart, and submit an order through a guided chat experience.</p>
-                <div class="project-tech"><span>WhatsApp Cloud API</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>JavaScript</span><span>Webhooks</span></div>
-                <div class="project-tile-actions"><a class="btn secondary" href="https://developers.facebook.com/docs/whatsapp/cloud-api/" target="_blank" rel="noopener noreferrer">WhatsApp Cloud API ↗</a><a class="btn secondary" href="https://workers.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Workers ↗</a></div>
-                <details class="project-case-study">
-                  <summary>Project details</summary>
-                  <div class="project-case-content">
-                    <div class="detail-item"><span class="detail-label">Overview</span><p>ShopOrder brings a lightweight shopping and order-capture experience into WhatsApp, so customers can interact with a business using a familiar messaging interface rather than installing a separate application.</p></div>
-                    <div class="detail-item"><span class="detail-label">Customer Experience</span><p>Welcome and shop menu → browse product categories → view available products → choose quantities → review the cart → increase or decrease quantities, remove items, or add more products → submit the order and receive an automated response.</p></div>
-                    <div class="detail-item"><span class="detail-label">Core Capabilities</span><p>Incoming message handling, guided conversational menus, category and product selection, cart updates, order-flow state handling, and automated WhatsApp responses.</p></div>
-                    <div class="detail-item"><span class="detail-label">Architecture</span><p>Meta WhatsApp Cloud API delivers incoming events to a Cloudflare Worker through a webhook. The Worker validates and processes webhook requests, manages the conversation flow, accesses the application's data layer, and sends replies through the WhatsApp Cloud API. Cloudflare D1 provides relational storage for application data.</p></div>
-                    <div class="detail-item"><span class="detail-label">My Contribution</span><p>Designed and implemented the WhatsApp ordering workflow, webhook integration, serverless request handling, message-processing logic, and Cloudflare deployment configuration.</p></div>
-                    <div class="detail-item"><span class="detail-label">Engineering Focus</span><p>Webhook verification, secure environment-based credentials, reliable event processing, API response handling, conversation-state management, and clear separation of test and production WhatsApp configurations.</p></div>
-                    <div class="detail-item"><span class="detail-label">Technology</span><p>WhatsApp Business Platform / Cloud API, Meta Webhooks, Cloudflare Workers, Cloudflare D1, JavaScript, and HTTP APIs.</p></div>
-                    <div class="detail-item"><span class="detail-label">Deployment &amp; Operations</span><p>Deployed as a serverless Cloudflare Worker. Live message delivery is subject to the connected WhatsApp Business Account's billing status, phone-number configuration, display-name approval, and Meta platform policies.</p></div>
-                    <div class="detail-item"><span class="detail-label">Business Applications</span><p>Suitable for retail stores, grocery shops, restaurants, and other small businesses that want to accept product enquiries and customer orders through WhatsApp.</p></div>
-                  </div>
-                </details>
-              </div>
-            </article>
-
-            <article class="project-tile project-tile--concept">
-              <div class="project-tile-visual"><span class="project-tile-number">06</span><span class="project-visual-icon">⌘</span><span class="project-visual-caption">Architecture · Performance</span></div>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Engineering</p>
-                <h3>Production Android Applications</h3>
-                <p class="project-tile-summary">Maintainable, production-ready Android apps built with modern architecture and performance in mind.</p>
-                <div class="project-tech"><span>Kotlin</span><span>Jetpack Compose</span><span>MVVM / MVI</span></div>
-                <details class="project-case-study"><summary>View case study</summary><div class="project-case-content">
-                  <div class="detail-item"><span class="detail-label">Challenge</span><p>Build maintainable, high-performance applications that can scale with product and user growth.</p></div>
-                  <div class="detail-item"><span class="detail-label">Solution</span><p>Use Clean Architecture, MVVM/MVI patterns, Kotlin Coroutines, and optimized data flows.</p></div>
-                  <div class="detail-item"><span class="detail-label">Key Features</span><p>Jetpack Compose UI, Firebase integration, offline support, and performance optimization.</p></div>
-                </div></details>
-              </div>
-            </article>
-
-            <article class="project-tile project-tile--concept">
-              <div class="project-tile-visual project-tile-visual--api"><span class="project-tile-number">07</span><span class="project-visual-icon">{ }</span><span class="project-visual-caption">Networking · Data</span></div>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Integrations</p>
-                <h3>API &amp; Backend Integration</h3>
-                <p class="project-tile-summary">Reliable app integrations with REST APIs, real-time synchronization, and robust error handling.</p>
-                <div class="project-tech"><span>Retrofit</span><span>OkHttp</span><span>Firebase</span></div>
-                <details class="project-case-study"><summary>View case study</summary><div class="project-case-content">
-                  <div class="detail-item"><span class="detail-label">Challenge</span><p>Maintain reliable communication, error handling, and data consistency across app states.</p></div>
-                  <div class="detail-item"><span class="detail-label">Solution</span><p>Use Retrofit with OkHttp, request interceptors, structured error handling, and caching strategies.</p></div>
-                  <div class="detail-item"><span class="detail-label">Key Features</span><p>Notifications, offline queuing, data synchronization, and WebSocket support.</p></div>
-                </div></details>
-              </div>
-            </article>
-
-            <article class="project-tile project-tile--concept">
-              <div class="project-tile-visual project-tile-visual--release"><span class="project-tile-number">08</span><span class="project-visual-icon">↗</span><span class="project-visual-caption">Automation · Delivery</span></div>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Release Engineering</p>
-                <h3>App Release &amp; CI/CD</h3>
-                <p class="project-tile-summary">Streamlined Android delivery through automated builds, testing, signing, and Play Store release workflows.</p>
-                <div class="project-tech"><span>GitHub Actions</span><span>CI/CD</span><span>Testing</span></div>
-                <details class="project-case-study"><summary>View case study</summary><div class="project-case-content">
-                  <div class="detail-item"><span class="detail-label">Challenge</span><p>Make builds and releases repeatable while reducing manual errors.</p></div>
-                  <div class="detail-item"><span class="detail-label">Solution</span><p>Configure GitHub Actions for automated builds, testing, signing, and staged deployment.</p></div>
-                  <div class="detail-item"><span class="detail-label">Key Features</span><p>Automated builds, unit and integration tests, app signing, staged rollouts, and monitoring.</p></div>
-                </div></details>
-              </div>
-            </article>
-                        <article class="project-tile project-tile--concept">
-              <div class="project-tile-media project-tile-media--fire">
-                <video controls playsinline preload="none" style="width:100%;height:100%"
-                       poster="assets/FireService-Safety-Management-Suite.webp"
-                       aria-label="Fire Safety inspections demo for admins and technicians, 1 minute"
-                       src="assets/Fire-Safety-Client.mp4">
-                  <a href="assets/Fire-Safety-Client.mp4">Watch the Fire Safety demo</a>
-                </video>
-                <span class="project-tile-number">09</span>
-              </div>
-              <div class="project-tile-body">
-                <p class="project-tile-kicker">Fire safety · Service management</p>
-                <h3>Fire Safety Service Management</h3>
-                <p class="project-tile-summary">A cross-platform field-service system for fire-protection teams, connecting building equipment, inspections, service work orders, and technician dispatch.</p>
-                <div class="project-tech"><span>Kotlin Multiplatform</span><span>Compose Multiplatform</span><span>Android · iOS · Web</span><span>Spring Boot · Java</span><span>PostgreSQL</span><span>Firebase</span><span>JWT</span></div>
-                <div class="project-tile-actions">
-                  <a class="btn secondary" href="https://github.com/manjit1990/FireAndSafty" target="_blank" rel="noopener noreferrer">Repository ↗</a>
-                </div>
-                <details class="project-case-study">
-                  <summary>View case study</summary>
-                  <div class="project-case-content">
-                    <div class="detail-item"><span class="detail-label">Challenge</span><p>Keep building and equipment records, scheduled inspections, service assignments, and field evidence connected between dispatchers and technicians.</p></div>
-                    <div class="detail-item"><span class="detail-label">Solution</span><p>A shared multiplatform app provides role-based admin and technician workflows, with a service backend and Firebase components in the project.</p></div>
-                    <div class="detail-item"><span class="detail-label">Work Orders & Dispatch</span><p>Admins create inspection, repair, maintenance, or emergency work orders, set priority, assign technicians, schedule visit windows, and add emergency contacts. The dispatch dashboard organizes active, unassigned, assigned, and closed work.</p></div>
-                    <div class="detail-item"><span class="detail-label">Inspections & Equipment</span><p>Monthly fire-alarm and deficiency forms capture checklist results. Equipment records cover extinguishers, alarms, smoke detectors, emergency lights, sprinklers, and fire doors.</p></div>
-                    <div class="detail-item"><span class="detail-label">Technician Visits</span><p>Field staff track a visit from acceptance and travel through on-site work and completion. Job reports support notes, photos, videos, and issue-resolved, safety-followed, and client-satisfied checks.</p></div>
-                    <div class="detail-item"><span class="detail-label">Team Operations</span><p>The app includes dispatch chat and technician broadcasts, visit or general-duty timesheets, and itemized customer invoices with tax and payment notes.</p></div>
-                    <div class="detail-item"><span class="detail-label">Architecture</span><p>Kotlin Multiplatform and Compose support Android, iOS, and JS/Wasm web targets. The repository also includes a Java Spring Boot backend, PostgreSQL configuration, Firebase data components, and JWT security.</p></div>
-                  </div>
-                </details>
-              </div>
-            </article>
-
-          </div>
-
-          <div class="project-note"><p>Have a similar project in mind? <a href="index.html#contact">Let's discuss your requirements ↗</a></p></div>
-        </section>
-
-
-        <section class="content-section container projects-page-cta">
-          <div class="section-label">Have a project in mind?</div>
-          <div class="contact-wrap">
-            <h3>Let’s build something useful.<br /><span>Start with a conversation.</span></h3>
-            <p class="contact-subtext">Tell me about your app, existing product, or integration needs. We can discuss scope and the best next step.</p>
-            <div class="contact-cta">
-              <a class="btn primary" href="index.html#demo-request">Request a Free Demo <span aria-hidden="true">↗</span></a>
-              <a class="contact-link" href="mailto:mbmanjit5@gmail.com?subject=Project%20Enquiry">or email mbmanjit5@gmail.com</a>
+          <div class="study-copy">
+            <p class="work-label">Field service</p>
+            <h2 id="fire-safety-case-title">Fire Safety Management</h2>
+            <p>A dispatcher assigns a visit to a technician. The same work order follows the technician on site and brings the completed inspection back to the office.</p>
+            <h3>Dispatch</h3>
+            <p>Office staff select a building, check its equipment and create a work order. They can set a priority, assign a technician and schedule a visit window.</p>
+            <h3>On-site inspection</h3>
+            <p>Technicians open the day’s schedule, start the visit and record fire alarm checks and deficiencies. They can add notes, photos and video to the job report.</p>
+            <h3>Report and follow-up</h3>
+            <p>The office can review the completed visit, including checklist answers and notes. The system also supports team messages, timesheets and itemized invoices.</p>
+            <h3>How I built it</h3>
+            <p>Kotlin Multiplatform and Compose share code across Android, iOS and the web. The backend uses Java, Spring Boot, PostgreSQL, Firebase and JWT authentication.</p>
+            <div class="study-links">
+              <a class="btn primary" href="index.html#contact">Discuss a project <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a class="text-action" href="https://github.com/manjit1990/FireAndSafty" target="_blank" rel="noopener">View repository ↗</a>
             </div>
-            <p class="contact-trust">Based in India (IST) · Works with clients in US, EU &amp; Australian time zones · Replies within 24 hours</p>
           </div>
-        </section>
+        </article>
+
+        <article class="study" id="driver" aria-labelledby="driver-title">
+          <div class="study-media">
+            <div class="study-images">
+              <a href="assets/los-moviles-home-map.webp" target="_blank" rel="noopener"><img src="assets/los-moviles-home-map.webp" alt="Driver availability and service area" loading="lazy" /></a>
+              <a href="assets/los-moviles-welcome.webp" target="_blank" rel="noopener"><img src="assets/los-moviles-welcome.webp" alt="Los Móviles welcome screen" loading="lazy" /></a>
+              <a href="assets/los-moviles-active-trip.webp" target="_blank" rel="noopener"><img src="assets/los-moviles-active-trip.webp" alt="Pickup countdown and passenger contact options" loading="lazy" /></a>
+            </div>
+          </div>
+          <div class="study-copy">
+            <p class="work-label">Ride-hailing</p>
+            <h2 id="driver-title">Los Móviles · Driver</h2>
+            <p>The Los Móviles Conductor app helps taxi drivers manage trips and contact passengers. It has over 10,000 downloads on Google Play.</p>
+            <h3>The challenge</h3>
+            <p>Drivers need to see where they can take trips, how soon to arrive and how to reach the passenger without losing track of the pickup.</p>
+            <h3>My work</h3>
+            <p>I worked on the Android driver app. The home map shows availability and service radius. During a trip, the pickup timer, address, payment details, call and chat actions sit together on one screen.</p>
+            <div class="study-links">
+              <a class="btn primary" href="index.html#contact">Discuss a project <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a class="text-action" href="https://play.google.com/store/apps/details?id=com.losmoviles.conductor" target="_blank" rel="noopener">Google Play ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="study" id="my-imc" aria-labelledby="my-imc-title">
+          <div class="study-media">
+            <div class="study-images">
+              <a href="assets/medical_app_portfolio_showcase.webp" target="_blank" rel="noopener"><img src="assets/medical_app_portfolio_showcase.webp" alt="My IMC patient dashboard" loading="lazy" /></a>
+              <a href="assets/imc_registration_portfolio.webp" target="_blank" rel="noopener"><img src="assets/imc_registration_portfolio.webp" alt="Patient registration" loading="lazy" /></a>
+              <a href="assets/laboratory_reports_portfolio.webp" target="_blank" rel="noopener"><img src="assets/laboratory_reports_portfolio.webp" alt="Laboratory reports" loading="lazy" /></a>
+              <a href="assets/medcare_medication_portfolio.webp" target="_blank" rel="noopener"><img src="assets/medcare_medication_portfolio.webp" alt="Medication information" loading="lazy" /></a>
+              <a href="assets/complete_healthcare_app_portfolio.webp" target="_blank" rel="noopener"><img src="assets/complete_healthcare_app_portfolio.webp" alt="Overview of patient services" loading="lazy" /></a>
+            </div>
+          </div>
+          <div class="study-copy">
+            <p class="work-label">Healthcare</p>
+            <h2 id="my-imc-title">My IMC</h2>
+            <p>International Medical Center’s patient app puts registration, laboratory reports and medication information on a phone.</p>
+            <h3>The challenge</h3>
+            <p>Patients use different services at different points in their care. Registration matters on the first visit, while test results and medication details bring people back.</p>
+            <h3>My work</h3>
+            <p>I worked on the patient-facing Android experience. Dedicated views help patients find a service or return to a report from the dashboard.</p>
+            <div class="study-links">
+              <a class="btn primary" href="index.html#contact">Discuss a project <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a class="text-action" href="https://play.google.com/store/apps/details?id=sa.med.imc.myimc&amp;hl=en&amp;gl=US" target="_blank" rel="noopener">Google Play ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="study" id="quotes" aria-labelledby="quotes-title">
+          <div class="study-media">
+            <div class="study-images">
+              <a href="assets/start-every-day-inspired.webp" target="_blank" rel="noopener"><img src="assets/start-every-day-inspired.webp" alt="Daily quote and sharing options" loading="lazy" /></a>
+              <a href="assets/find_quotes_for_every_mood.webp" target="_blank" rel="noopener"><img src="assets/find_quotes_for_every_mood.webp" alt="Browse quotes by mood" loading="lazy" /></a>
+              <a href="assets/save_your_favorite_quotes.webp" target="_blank" rel="noopener"><img src="assets/save_your_favorite_quotes.webp" alt="Saved quotes and collections" loading="lazy" /></a>
+            </div>
+          </div>
+          <div class="study-copy">
+            <p class="work-label">Lifestyle</p>
+            <h2 id="quotes-title">Daily Motivational Quotes</h2>
+            <p>Daily Motivational Quotes &amp; Affirmations helps people find the right quote for the day and come back to it later.</p>
+            <h3>The challenge</h3>
+            <p>A good quote is easy to lose in a long feed. People need a quick way to find something that fits their mood and save it for later.</p>
+            <h3>My work</h3>
+            <p>I worked on quote discovery, favorites and collections in the Kotlin Android app. People can browse by category, share a quote or set a daily reminder.</p>
+            <div class="study-links">
+              <a class="btn primary" href="index.html#contact">Discuss a project <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a class="text-action" href="https://play.google.com/store/apps/details?id=com.motivation.affirmations&amp;hl=en" target="_blank" rel="noopener">Google Play ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="study" id="passenger" aria-labelledby="passenger-title">
+          <div class="study-media">
+            <div class="study-images">
+              <a href="assets/taxi_app_portfolio_showcase.webp" target="_blank" rel="noopener"><img src="assets/taxi_app_portfolio_showcase.webp" alt="Nearby cars and pickup map" loading="lazy" /></a>
+              <a href="assets/taxi_app_portfolio_promo.webp" target="_blank" rel="noopener"><img src="assets/taxi_app_portfolio_promo.webp" alt="Fare options and booking" loading="lazy" /></a>
+              <a href="assets/taxi_driver_tracking_portfolio.webp" target="_blank" rel="noopener"><img src="assets/taxi_driver_tracking_portfolio.webp" alt="Driver location and ride status" loading="lazy" /></a>
+              <a href="assets/taxi_trip_history_portfolio.webp" target="_blank" rel="noopener"><img src="assets/taxi_trip_history_portfolio.webp" alt="Trip history and ride details" loading="lazy" /></a>
+            </div>
+          </div>
+          <div class="study-copy">
+            <p class="work-label">Ride-hailing</p>
+            <h2 id="passenger-title">Los Móviles · Passenger</h2>
+            <p>Los Móviles Usuario is the passenger side of the taxi service, from finding a nearby car to looking up a previous trip.</p>
+            <h3>The challenge</h3>
+            <p>A rider needs different information before booking, while waiting for pickup and after a trip.</p>
+            <h3>My work</h3>
+            <p>I worked on the Android passenger experience. The booking map shows nearby taxis and fare choices. Once booked, riders can track the driver and later find the trip in their history.</p>
+            <div class="study-links">
+              <a class="btn primary" href="index.html#contact">Discuss a project <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a class="text-action" href="https://play.google.com/store/apps/details?id=com.losmoviles.usuario&amp;hl=en-US" target="_blank" rel="noopener">Google Play ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="study" id="shoporder" aria-labelledby="shoporder-title">
+          <div class="study-media">
+            <div class="study-images">
+              <a href="assets/shoporder-banner.webp" target="_blank" rel="noopener"><img src="assets/shoporder-banner.webp" alt="ShopOrder product menu, shopping cart and order confirmation in WhatsApp" loading="lazy" /></a>
+            </div>
+          </div>
+          <div class="study-copy">
+            <p class="work-label">Commerce</p>
+            <h2 id="shoporder-title">ShopOrder</h2>
+            <p>A customer can order from a local store through a WhatsApp conversation without installing a separate shopping app.</p>
+            <h3>The customer experience</h3>
+            <p>Shoppers browse categories, pick products and choose quantities. They can adjust the cart, remove items and confirm the order in the same chat.</p>
+            <h3>My work</h3>
+            <p>I built the ordering flow, connected Meta’s WhatsApp Cloud API and deployed the webhook on Cloudflare Workers. The worker validates incoming events, updates the conversation state and sends replies. Cloudflare D1 stores application data.</p>
+            <h3>Operations</h3>
+            <p>Test and production accounts use separate settings. Live delivery depends on the business account’s billing, phone setup and approvals from Meta.</p>
+            <div class="study-links">
+              <a class="btn primary" href="index.html#contact">Discuss a project <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+              <a class="text-action" href="https://developers.facebook.com/docs/whatsapp/cloud-api/" target="_blank" rel="noopener">WhatsApp Cloud API ↗</a>
+              <a class="text-action" href="https://workers.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Workers ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <dialog class="study-reader">
+          <div class="reader-bar">
+            <span class="work-label">Case study</span>
+            <button type="button" aria-label="Close case study" autofocus>×</button>
+          </div>
+        </dialog>
       </main>
       <footer class="footer container">
         <div class="footer-content"><p><strong>Manjit Singh</strong></p><p>Android, iOS &amp; web apps for startups • Kotlin Multiplatform</p></div>
       </footer>
     </div>
     <script src="script.js"></script>
+    <script src="projects.js"></script>
   </body>
 </html>
