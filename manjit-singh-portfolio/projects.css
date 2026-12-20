@@ -178,7 +178,9 @@
 .cover-driver img:nth-child(3) { width: 35%; left: 32.5%; }
 .cover-passenger img { max-width: 210px; }
 .cover-passenger img:nth-child(3) { left: 50%; translate: -50%; }
-.cover-shoporder { background: #061f13; }
+.cover-shoporder { background: linear-gradient(120deg, #eafae7, #9ae1ae); }
+.shop-demo { display: block; width: min(100%, 44vh); aspect-ratio: 4 / 5; margin-inline: auto; border-radius: 12px; background: #061f13; }
+.shop-resources { display: flex; align-items: center; justify-content: center; gap: 12px 20px; flex-wrap: wrap; margin-top: 16px; }
 .cover-shoporder img:first-child { inset: 0; width: 100%; height: 100%; object-fit: contain; transform: none; }
 .work-info { padding: 24px; position: relative; }
 .work-info .work-label { font-size: 10px; }

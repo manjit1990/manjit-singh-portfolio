@@ -59,6 +59,7 @@
 }
 .home-feature:hover { border-color: var(--primary); }
 .home-feature img { width: 100%; height: auto; }
+.home-feature.shop-feature img { height: clamp(290px, 31vw, 400px); object-fit: contain; background: linear-gradient(120deg, #eafae7, #9ae1ae); }
 .home-feature > div { padding: 24px 36px 24px 0; }
 .home-feature h3 { font-size: clamp(24px, 2.5vw, 36px); }
 .home-feature p { max-width: 420px; font-size: 14px; }

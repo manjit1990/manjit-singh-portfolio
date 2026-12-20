@@ -99,7 +99,12 @@ if (reader.showModal) {
     setupGallery(study.querySelector('.study-media'));
     reader.append(study);
   }
+  function pauseStudyVideos() {
+    reader.querySelectorAll('video').forEach(player => player.pause());
+  }
+  reader.addEventListener('close', pauseStudyVideos);
   function syncReader() {
+    pauseStudyVideos();
     const study = studies.find(item => '#' + item.id === location.hash);
     if (!study) {
       if (reader.open) reader.close();
